@@ -87,14 +87,84 @@
                 <div class="card-header">
                     <h2 class="h5 mb-0">Mi stack tecnológico</h2>
                 </div>
-                <div class="card-body">
-                    <div class="d-flex flex-wrap gap-2 justify-content-center">
-                        <span class="badge bg-primary fs-6">React</span>
-                        <span class="badge bg-primary fs-6">React Native</span>
-                        <span class="badge bg-primary fs-6">Nodejs</span>
-                        <span class="badge bg-primary fs-6">Typescript</span>
-                        <span class="badge bg-primary fs-6">.Net</span>
-                        <span class="badge bg-primary fs-6">Postgres</span>
+                <div class="accordion accordion-flush" id="stackAccordion">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#stackReact" aria-expanded="true" aria-controls="stackReact">
+                                React
+                            </button>
+                        </h3>
+                        <div id="stackReact" class="accordion-collapse collapse show" data-bs-parent="#stackAccordion">
+                            <div class="accordion-body">
+                                <span class="badge bg-primary mb-2">Frontend</span>
+                                <p class="mb-0">Biblioteca para crear interfaces web dinámicas y componentes reutilizables.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#stackReactNative" aria-expanded="false" aria-controls="stackReactNative">
+                                React Native
+                            </button>
+                        </h3>
+                        <div id="stackReactNative" class="accordion-collapse collapse" data-bs-parent="#stackAccordion">
+                            <div class="accordion-body">
+                                <span class="badge bg-success mb-2">Mobile</span>
+                                <p class="mb-0">Framework para desarrollar aplicaciones móviles multiplataforma con JavaScript.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#stackNodejs" aria-expanded="false" aria-controls="stackNodejs">
+                                Nodejs
+                            </button>
+                        </h3>
+                        <div id="stackNodejs" class="accordion-collapse collapse" data-bs-parent="#stackAccordion">
+                            <div class="accordion-body">
+                                <span class="badge bg-dark mb-2">Backend</span>
+                                <p class="mb-0">Entorno de ejecución para construir APIs y servicios del lado del servidor.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#stackTypescript" aria-expanded="false" aria-controls="stackTypescript">
+                                Typescript
+                            </button>
+                        </h3>
+                        <div id="stackTypescript" class="accordion-collapse collapse" data-bs-parent="#stackAccordion">
+                            <div class="accordion-body">
+                                <span class="badge bg-info text-dark mb-2">Lenguaje</span>
+                                <p class="mb-0">Superset de JavaScript que añade tipado estático para código más seguro.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#stackDotNet" aria-expanded="false" aria-controls="stackDotNet">
+                                .Net
+                            </button>
+                        </h3>
+                        <div id="stackDotNet" class="accordion-collapse collapse" data-bs-parent="#stackAccordion">
+                            <div class="accordion-body">
+                                <span class="badge bg-secondary mb-2">Backend</span>
+                                <p class="mb-0">Plataforma de Microsoft para aplicaciones web, APIs y servicios empresariales.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#stackPostgres" aria-expanded="false" aria-controls="stackPostgres">
+                                Postgres
+                            </button>
+                        </h3>
+                        <div id="stackPostgres" class="accordion-collapse collapse" data-bs-parent="#stackAccordion">
+                            <div class="accordion-body">
+                                <span class="badge bg-warning text-dark mb-2">Base de datos</span>
+                                <p class="mb-0">Sistema de gestión de bases de datos relacional de código abierto.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
