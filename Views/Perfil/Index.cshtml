@@ -1,0 +1,11 @@
+<div class="card p-4">
+    <h1>@ViewBag.Nombre</h1>
+    <h2>@ViewBag.Ocupacion</h2>
+    <h3>Disponible: @(ViewBag.Disponible ? "Disponible" : "No disponible")</h3>
+    <ul>
+        @foreach (var habilidad in ViewBag.Habilidades)
+        {
+            <li>@habilidad</li>
+        }
+    </ul>
+</div>

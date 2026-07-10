@@ -1,0 +1,88 @@
+﻿@using WelcomeAppDotNet.ViewModel
+@model HomeViewModel
+@{
+    // Layout = "_AppLayout";
+    ViewData["Title"] = "Bienvenido a mi Aplicación Web";
+    var alumno = Model.Alumno;
+}
+
+<div class="text-center">
+    <h1 class="display-4 mb-4">@ViewData["Title"]</h1>
+
+    <img src="@Url.Content("~/images/foto carnet.png")"
+         alt="Foto de @alumno.Nombre @alumno.Apellido"
+         class="img-thumbnail rounded-circle mb-4 mx-auto d-block" style="width: 200px;" />
+
+    <div class="row justify-content-center mb-4">
+        <div class="col-md-6">
+            <div class="card text-start">
+                <div class="card-header">
+                    <h2 class="h5 mb-0">Datos del alumno</h2>
+                </div>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Materia:</span>
+                        <span class="fw-bold">@Model.Materia</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Nombre:</span>
+                        <span class="fw-bold">@alumno.Nombre</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Apellido:</span>
+                        <span class="fw-bold">@alumno.Apellido</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Edad:</span>
+                        <span class="fw-bold">@alumno.Edad</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Email:</span>
+                        <span class="fw-bold">@alumno.Email</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Teléfono:</span>
+                        <span class="fw-bold">@alumno.Telefono</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Dirección:</span>
+                        <span class="fw-bold">@alumno.Direccion</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>Ciudad:</span>
+                        <span class="fw-bold">@alumno.Ciudad</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between">
+                        <span>País:</span>
+                        <span class="fw-bold">@alumno.Pais</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="row justify-content-center mb-4">
+        <div class="col-md-8">
+            <div class="card text-start">
+                <div class="card-header">
+                    <h2 class="h5 mb-0">Mi stack tecnológico</h2>
+                </div>
+                <div class="card-body">
+                    <div class="d-flex flex-wrap gap-2 justify-content-center">
+                        <span class="badge bg-primary fs-6">React</span>
+                        <span class="badge bg-primary fs-6">React Native</span>
+                        <span class="badge bg-primary fs-6">Nodejs</span>
+                        <span class="badge bg-primary fs-6">Typescript</span>
+                        <span class="badge bg-primary fs-6">.Net</span>
+                        <span class="badge bg-primary fs-6">Postgres</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="d-flex gap-2 justify-content-center">
+        <a class="btn btn-primary" asp-controller="Home" asp-action="Contacto">Ir a Contacto</a>
+        <a class="btn btn-outline-primary" asp-controller="Perfil" asp-action="Index">Ir a Perfil</a>
+    </div>
+</div>

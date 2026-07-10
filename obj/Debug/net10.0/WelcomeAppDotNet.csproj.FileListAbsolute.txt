@@ -1,0 +1,194 @@
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/appsettings.Development.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/appsettings.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/WelcomeAppDotNet.staticwebassets.runtime.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/WelcomeAppDotNet.staticwebassets.endpoints.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/WelcomeAppDotNet
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/WelcomeAppDotNet.deps.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/WelcomeAppDotNet.runtimeconfig.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/WelcomeAppDotNet.dll
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/WelcomeAppDotNet.pdb
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.AssemblyInfoInputs.cache
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.AssemblyInfo.cs
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.csproj.CoreCompileInputs.cache
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.MvcApplicationPartsAssemblyInfo.cache
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.RazorAssemblyInfo.cache
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.RazorAssemblyInfo.cs
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/scopedcss/bundle/WelcomeAppDotNet.styles.css
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/scopedcss/projectbundle/WelcomeAppDotNet.bundle.scp.css
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/il4lvtbtp9-{0}-b9sayid5wm-b9sayid5wm.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/h1vs86toeh-{0}-61n19gt1b8-61n19gt1b8.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/o4eyi3vqgz-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/dfz8dm7c64-{0}-bqjiyaj88i-bqjiyaj88i.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/z6cwztgv1h-{0}-c2jlpeoesf-c2jlpeoesf.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/k5uogk590f-{0}-erw9l3u2r3-erw9l3u2r3.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/uhides6z4o-{0}-aexeepp0ev-aexeepp0ev.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/sxi28oxits-{0}-d7shbmvgxk-d7shbmvgxk.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/us5msuv9iq-{0}-ausgxo2sd3-ausgxo2sd3.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/8yvoyizwqy-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/irp000o7gp-{0}-cosvhxvwiu-cosvhxvwiu.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/iz66707msx-{0}-ub07r2b239-ub07r2b239.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/6nveazkldy-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/3risg6d9o6-{0}-b7pk76d08c-b7pk76d08c.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/d0lux43cde-{0}-fsbi9cje9m-fsbi9cje9m.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/a1dcg1g0e2-{0}-rzd6atqjts-rzd6atqjts.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/jkxicld5v5-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/iju5wn41cb-{0}-dxx9fxp4il-dxx9fxp4il.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/uj0evppzc3-{0}-jd9uben2k1-jd9uben2k1.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/1m3ge4zbc3-{0}-khv3u5hwcm-khv3u5hwcm.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/38uroq9gw7-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/00pvadxbci-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/waqvgml8os-{0}-c2oey78nd0-c2oey78nd0.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/ohgnpxo5d4-{0}-tdbxkamptv-tdbxkamptv.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/9ydalltaxz-{0}-j5mq2jizvt-j5mq2jizvt.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/ds1qhpri26-{0}-06098lyss8-06098lyss8.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/b36mk7ifub-{0}-nvvlpmu67g-nvvlpmu67g.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/z5dhg7o52m-{0}-s35ty4nyc5-s35ty4nyc5.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/7czpx40kh3-{0}-pj5nd1wqec-pj5nd1wqec.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/5l7hptoygb-{0}-46ein0sx1k-46ein0sx1k.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/rugftbq4u7-{0}-v0zj4ognzu-v0zj4ognzu.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/qtcdwsa09u-{0}-37tfw0ft22-37tfw0ft22.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/4pekaff8ep-{0}-hrwsygsryq-hrwsygsryq.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/nrbgnwgr20-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/2gtiy26n8w-{0}-ft3s53vfgj-ft3s53vfgj.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/cv9umjk6ib-{0}-6cfz1n2cew-6cfz1n2cew.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/3x3t6cm8n9-{0}-6pdc2jztkx-6pdc2jztkx.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/azcru6e4z9-{0}-493y06b0oq-493y06b0oq.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/904qthz8tg-{0}-iovd86k7lj-iovd86k7lj.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/mqsaemxev5-{0}-vr1egmr9el-vr1egmr9el.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/aubk5jf2bd-{0}-kbrnm935zg-kbrnm935zg.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/l540t4xpeu-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/widx81ja2o-{0}-y7v9cxd14o-y7v9cxd14o.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/ff25rzylsq-{0}-notf2xhcfb-notf2xhcfb.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/a7bevjcot8-{0}-h1s4sie4z3-h1s4sie4z3.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/dioz0q8bfm-{0}-63fj8s7r0e-63fj8s7r0e.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/7gf1cmxi5i-{0}-0j3bgjxly4-0j3bgjxly4.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/nxsd9is8pt-{0}-47otxtyo56-47otxtyo56.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/o0uvodz03c-{0}-4v8eqarkd7-4v8eqarkd7.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/hm4fh7kaum-{0}-356vix0kms-356vix0kms.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/x1hjorh4ez-{0}-83jwlth58m-83jwlth58m.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/21matss70z-{0}-mrlpezrjn3-mrlpezrjn3.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/oh2h202o4b-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/irp84i2q31-{0}-ag7o75518u-ag7o75518u.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/00ehj1kljd-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/ohhzvv25j2-{0}-0i3buxo5is-0i3buxo5is.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/gckkz8ffii-{0}-o1o13a6vjx-o1o13a6vjx.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/m72sthti85-{0}-ttgo8qnofa-ttgo8qnofa.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/uhlyhyahfk-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/kravdbgfsv-{0}-muycvpuwrr-muycvpuwrr.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/j6sknaugr5-{0}-87fc7y1x7t-87fc7y1x7t.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/i5ufzhy159-{0}-mlv21k5csn-mlv21k5csn.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/xk9oj333l4-{0}-hzi1dzfj32-hzi1dzfj32.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/vobepttye9-{0}-hzi1dzfj32-hzi1dzfj32.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/staticwebassets.build.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/staticwebassets.development.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/swae.build.ex.cache
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.dll
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/refint/WelcomeAppDotNet.dll
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.pdb
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.genruntimeconfig.cache
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo Multiplataforma de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/ref/WelcomeAppDotNet.dll
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/appsettings.Development.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/appsettings.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/WelcomeAppDotNet.staticwebassets.endpoints.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/WelcomeAppDotNet.staticwebassets.runtime.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/WelcomeAppDotNet
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/WelcomeAppDotNet.deps.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/WelcomeAppDotNet.runtimeconfig.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/WelcomeAppDotNet.dll
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/bin/Debug/net10.0/WelcomeAppDotNet.pdb
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.AssemblyInfoInputs.cache
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.AssemblyInfo.cs
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.csproj.CoreCompileInputs.cache
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.MvcApplicationPartsAssemblyInfo.cache
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.RazorAssemblyInfo.cache
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.RazorAssemblyInfo.cs
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/scopedcss/bundle/WelcomeAppDotNet.styles.css
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/scopedcss/projectbundle/WelcomeAppDotNet.bundle.scp.css
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/il4lvtbtp9-{0}-b9sayid5wm-b9sayid5wm.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/h1vs86toeh-{0}-61n19gt1b8-61n19gt1b8.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/o4eyi3vqgz-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/dfz8dm7c64-{0}-bqjiyaj88i-bqjiyaj88i.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/z6cwztgv1h-{0}-c2jlpeoesf-c2jlpeoesf.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/k5uogk590f-{0}-erw9l3u2r3-erw9l3u2r3.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/uhides6z4o-{0}-aexeepp0ev-aexeepp0ev.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/sxi28oxits-{0}-d7shbmvgxk-d7shbmvgxk.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/us5msuv9iq-{0}-ausgxo2sd3-ausgxo2sd3.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/8yvoyizwqy-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/irp000o7gp-{0}-cosvhxvwiu-cosvhxvwiu.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/iz66707msx-{0}-ub07r2b239-ub07r2b239.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/6nveazkldy-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/3risg6d9o6-{0}-b7pk76d08c-b7pk76d08c.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/d0lux43cde-{0}-fsbi9cje9m-fsbi9cje9m.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/a1dcg1g0e2-{0}-rzd6atqjts-rzd6atqjts.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/jkxicld5v5-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/iju5wn41cb-{0}-dxx9fxp4il-dxx9fxp4il.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/uj0evppzc3-{0}-jd9uben2k1-jd9uben2k1.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/1m3ge4zbc3-{0}-khv3u5hwcm-khv3u5hwcm.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/38uroq9gw7-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/00pvadxbci-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/waqvgml8os-{0}-c2oey78nd0-c2oey78nd0.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/ohgnpxo5d4-{0}-tdbxkamptv-tdbxkamptv.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/9ydalltaxz-{0}-j5mq2jizvt-j5mq2jizvt.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/ds1qhpri26-{0}-06098lyss8-06098lyss8.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/b36mk7ifub-{0}-nvvlpmu67g-nvvlpmu67g.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/z5dhg7o52m-{0}-s35ty4nyc5-s35ty4nyc5.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/7czpx40kh3-{0}-pj5nd1wqec-pj5nd1wqec.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/5l7hptoygb-{0}-46ein0sx1k-46ein0sx1k.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/rugftbq4u7-{0}-v0zj4ognzu-v0zj4ognzu.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/qtcdwsa09u-{0}-37tfw0ft22-37tfw0ft22.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/4pekaff8ep-{0}-hrwsygsryq-hrwsygsryq.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/nrbgnwgr20-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/2gtiy26n8w-{0}-ft3s53vfgj-ft3s53vfgj.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/cv9umjk6ib-{0}-6cfz1n2cew-6cfz1n2cew.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/3x3t6cm8n9-{0}-6pdc2jztkx-6pdc2jztkx.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/azcru6e4z9-{0}-493y06b0oq-493y06b0oq.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/904qthz8tg-{0}-iovd86k7lj-iovd86k7lj.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/mqsaemxev5-{0}-vr1egmr9el-vr1egmr9el.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/aubk5jf2bd-{0}-kbrnm935zg-kbrnm935zg.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/l540t4xpeu-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/widx81ja2o-{0}-y7v9cxd14o-y7v9cxd14o.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/ff25rzylsq-{0}-notf2xhcfb-notf2xhcfb.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/a7bevjcot8-{0}-h1s4sie4z3-h1s4sie4z3.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/dioz0q8bfm-{0}-63fj8s7r0e-63fj8s7r0e.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/7gf1cmxi5i-{0}-0j3bgjxly4-0j3bgjxly4.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/nxsd9is8pt-{0}-47otxtyo56-47otxtyo56.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/o0uvodz03c-{0}-4v8eqarkd7-4v8eqarkd7.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/hm4fh7kaum-{0}-356vix0kms-356vix0kms.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/x1hjorh4ez-{0}-83jwlth58m-83jwlth58m.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/21matss70z-{0}-mrlpezrjn3-mrlpezrjn3.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/oh2h202o4b-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/irp84i2q31-{0}-ag7o75518u-ag7o75518u.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/00ehj1kljd-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/ohhzvv25j2-{0}-0i3buxo5is-0i3buxo5is.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/gckkz8ffii-{0}-o1o13a6vjx-o1o13a6vjx.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/m72sthti85-{0}-ttgo8qnofa-ttgo8qnofa.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/uhlyhyahfk-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/kravdbgfsv-{0}-muycvpuwrr-muycvpuwrr.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/j6sknaugr5-{0}-87fc7y1x7t-87fc7y1x7t.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/i5ufzhy159-{0}-mlv21k5csn-mlv21k5csn.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/xk9oj333l4-{0}-hzi1dzfj32-hzi1dzfj32.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/compressed/vobepttye9-{0}-hzi1dzfj32-hzi1dzfj32.gz
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/staticwebassets.build.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/staticwebassets.development.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/swae.build.ex.cache
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.dll
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/refint/WelcomeAppDotNet.dll
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.pdb
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.genruntimeconfig.cache
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/ref/WelcomeAppDotNet.dll
