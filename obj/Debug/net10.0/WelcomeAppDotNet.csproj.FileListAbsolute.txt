@@ -192,3 +192,4 @@
 /Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.pdb
 /Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.genruntimeconfig.cache
 /Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/ref/WelcomeAppDotNet.dll
+/Users/kevrodriguez/Documents/Documentos Kevin/Desarrollo de Aplicaciones Web/WelcomeAppDotNet/obj/Debug/net10.0/WelcomeAppDotNet.sourcelink.json

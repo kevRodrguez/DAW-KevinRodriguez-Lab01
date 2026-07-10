@@ -4,14 +4,34 @@
     // Layout = "_AppLayout";
     ViewData["Title"] = "Bienvenido a mi Aplicación Web";
     var alumno = Model.Alumno;
+    var fechaHoy = DateTime.Now.ToString("dddd, d 'de' MMMM 'de' yyyy");
 }
 
 <div class="text-center">
-    <h1 class="display-4 mb-4">@ViewData["Title"]</h1>
+    <h1 class="display-4 mb-2">@ViewData["Title"]</h1>
+    <p class="text-muted mb-4">@fechaHoy</p>
 
     <img src="@Url.Content("~/images/foto carnet.png")"
          alt="Foto de @alumno.Nombre @alumno.Apellido"
          class="img-thumbnail rounded-circle mb-4 mx-auto d-block" style="width: 200px;" />
+
+    <div class="row justify-content-center mb-4">
+        <div class="col-md-8">
+            <div class="card text-start">
+                <div class="card-header">
+                    <h2 class="h5 mb-0">Sobre mí</h2>
+                </div>
+                <div class="card-body">
+                    <p class="mb-3">
+                        Estudiante de Ingeniería de Software de El Salvador 🇸🇻. Soy un desarrollador y diseñador Junior bilingüe (Español e Inglés) apasionado por crear experiencias digitales.
+                    </p>
+                    <p class="mb-0">
+                        Me especializo en desarrollo frontend con React y React Native, y tengo experiencia construyendo APIs robustas con Node.js y TypeScript. Valoro el minimalismo y el diseño centrado en el usuario: software que funciona bien y se ve bien.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <div class="row justify-content-center mb-4">
         <div class="col-md-6">
